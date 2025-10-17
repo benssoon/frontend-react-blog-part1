@@ -1,9 +1,11 @@
 import './Post.css';
+import {useParams} from 'react-router-dom';
 
 function Post() {
+    const {id} = useParams();
     return (
         <>
-            <h1>Hier komt een formulier om nieuwe posts te maken.</h1>
+            <h2>{id}</h2>
         </>
     );
 }
