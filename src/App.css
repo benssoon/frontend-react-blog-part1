@@ -43,9 +43,9 @@
 }
 
 .active-menu-link {
-    border-bottom: solid var(--color-white) 2px;
+    border-bottom: solid var(--color-accent-orange) 2px;
 }
 
 .default-menu-link {
-    border-bottom: solid orange 2px;
+    border-bottom: none;
 }

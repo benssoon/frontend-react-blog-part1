@@ -13,12 +13,19 @@ function App() {
                 <img src={logo} alt="Company logo"/>
                 <ul className="navBar-links">
                     <li><NavLink
-                        className={({isActive}) => isActive ? 'active-menu-link' : 'default-menu-link'}
+                        className={ ( {isActive} ) => isActive ? 'active-menu-link' : 'default-menu-link'}
                         to="/">
                         Home
                     </NavLink></li>
-                    <li><NavLink to="/post">Nieuwe post maken</NavLink></li>
-                    <li><NavLink to="/all-posts">Alle posts</NavLink></li>
+                    <li><NavLink
+                        className={ ( {isActive} ) => isActive ? 'active-menu-link' : 'default-menu-link'}
+                        to="/post">
+                        Nieuwe post maken
+                    </NavLink></li>
+                    <li><NavLink
+                        className={ ( {isActive} ) => isActive ? 'active-menu-link' : 'default-menu-link'}
+                        to="/all-posts">
+                        Alle posts</NavLink></li>
                 </ul>
             </nav>
             <div className="page-container">
