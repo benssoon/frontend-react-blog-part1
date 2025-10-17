@@ -15,8 +15,6 @@ function App() {
                 <Route path="/all-posts" element={<AllPosts/>}/>
                 <Route path="/404" element={<NotFound/>}/>
             </Routes>
-            <img src={logo} alt="Company logo"/>
-            <h1>Begin hier met het maken van jouw blog-applicatie!</h1>
         </div>
     )
 }
